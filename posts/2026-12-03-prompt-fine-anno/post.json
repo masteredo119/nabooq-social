@@ -1,0 +1,95 @@
+{
+  "topic": "5 prompt per chiudere il 2026 (bilancio, obiettivi, auguri, inbox, piano gennaio)",
+  "format": "carosello",
+  "rubrica": "Da salvare",
+  "formato": "prompt da copiare",
+  "scheduled": "2026-12-03T12:30:00+01:00",
+  "sources": [
+    "Prompt originali scritti da Nabooq: nessun dato, numero o data esterna da verificare. Funzionano con ChatGPT, Claude, Gemini o Copilot."
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "Da salvare · Prompt",
+      "title": "5 prompt per<br><span class=\"m\">chiudere bene il 2026.</span>",
+      "sub": "Copiali, incollali, cambia le parti tra parentesi."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Prima di iniziare",
+      "title": "Dicembre è pieno.<br><span class=\"m\">L'IA ti aiuta a chiuderlo.</span>",
+      "body": "Bilancio, obiettivi, auguri, email arretrate: sono compiti perfetti per l'IA.<br><br>Funzionano con <b>ChatGPT, Claude, Gemini o Copilot</b>. Tu metti i dettagli, lei fa la prima bozza."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Prompt da copiare · 1/3",
+      "title": "Il bilancio",
+      "items": [
+        "“Ti incollo le note del mio anno. Dividile in <b>risultati, errori e lezioni</b>, massimo 5 punti ciascuno.”",
+        "“Fammi <b>10 domande</b> per capire cosa è andato bene nel mio 2026. Una alla volta.”"
+      ]
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kicker": "Prompt da copiare · 2/3",
+      "title": "Gli obiettivi",
+      "items": [
+        "“Trasforma questi desideri per il 2027 in <b>3 obiettivi misurabili</b>, con il primo passo da fare a gennaio: <b>[elenco]</b>.”"
+      ]
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Prompt da copiare · 3/3",
+      "title": "Auguri e inbox",
+      "items": [
+        "“Scrivi un messaggio di auguri per <b>[cliente/collega]</b>: 3 righe, tono caldo ma professionale, cita <b>[progetto fatto insieme]</b>.”",
+        "“Ti incollo 10 email arretrate. Ordinale per <b>urgenza</b> e scrivi una risposta breve per ognuna.”"
+      ]
+    },
+    {
+      "type": "stat",
+      "theme": "ice",
+      "kicker": "Il trucco",
+      "big": "1 riga",
+      "caption": "Aggiungi sempre: <b>“Prima di rispondere, fammi le domande che ti servono.”</b>",
+      "note": "Risposte più precise, meno bozze da rifare."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "In pratica",
+      "title": "Cosa fare<br><span class=\"m\">da domani.</span>",
+      "items": [
+        "Salva il post e <b>scegli un prompt</b> al giorno.",
+        "Non incollare <b>dati sensibili</b> di clienti o colleghi.",
+        "Rileggi sempre: la bozza è dell'IA, <b>la firma è tua</b>."
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {
+          "icon": "+",
+          "text": "Segui @nabooq_"
+        },
+        {
+          "icon": "↓",
+          "text": "Salva il post"
+        },
+        {
+          "icon": "↗",
+          "text": "Mandalo a chi chiude l'anno di corsa"
+        }
+      ]
+    }
+  ],
+  "caption": "5 prompt per chiudere il 2026 con l'IA, pronti da copiare.\n\nDicembre è il mese delle cose da chiudere: bilancio, obiettivi, auguri, email arretrate. Con l'intelligenza artificiale fai la prima bozza in pochi minuti.\n\n→ 2 prompt per fare il bilancio dell'anno\n→ 1 prompt per trasformare i desideri in obiettivi 2027\n→ 2 prompt per auguri personalizzati e inbox arretrata\n→ il trucco di una riga che migliora ogni risposta\n\nSalvalo per quando ti serve.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#prompt #ChatGPT #intelligenzaartificiale #produttività #obiettivi"
+}

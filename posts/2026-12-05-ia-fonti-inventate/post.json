@@ -1,0 +1,85 @@
+{
+  "topic": "L'IA si inventa le fonti: i casi nei tribunali UK e 4 controlli",
+  "format": "carosello",
+  "rubrica": "IA nella vita vera",
+  "formato": "mito sfatato",
+  "scheduled": "2026-12-05T12:30:00+01:00",
+  "sources": [
+    "https://www.thebureauinvestigates.com/stories/2026-11-26/ai-is-throwing-the-court-system-into-disarray"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "IA nella vita vera · Mito",
+      "title": "L'IA inventa le fonti.<br><span class=\"m\">Anche in tribunale.</span>",
+      "sub": "Come accorgertene prima che succeda a te."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Il mito",
+      "title": "“Se l'IA cita una fonte,<br><span class=\"m\">la fonte esiste.”</span>",
+      "body": "Falso. Un chatbot può scrivere titoli, sentenze e autori <b>che sembrano veri</b> e non lo sono.<br><br>Si chiamano <b>allucinazioni</b>: risposte inventate, dette con sicurezza."
+    },
+    {
+      "type": "stat",
+      "theme": "ice",
+      "kicker": "Il caso",
+      "big": "20+",
+      "caption": "cause nel Regno Unito in cui i giudici hanno attribuito all'IA <b>sentenze citate che non esistono</b>.",
+      "note": "Fonte: Bureau of Investigative Journalism, 26 novembre 2026, su sentenze pubblicate."
+    },
+    {
+      "type": "text",
+      "theme": "dark",
+      "kicker": "Com'è iniziata",
+      "title": "Nove sentenze.<br><span class=\"m\">Tutte inventate.</span>",
+      "body": "Nel primo caso, a fine 2023, una persona ha portato in tribunale <b>9 decisioni</b> a sostegno della sua causa.<br><br>Il tribunale ha concluso che erano state <b>generate con l'IA</b>."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Da salvare",
+      "title": "4 controlli<br><span class=\"m\">prima di fidarti.</span>",
+      "items": [
+        "Chiedi il <b>link</b> e aprilo davvero.",
+        "Cerca il titolo esatto su Google, <b>tra virgolette</b>.",
+        "Controlla che la fonte dica <b>proprio quella cosa</b>.",
+        "Se non la trovi in 2 minuti, <b>non usarla</b>."
+      ]
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kicker": "In pratica",
+      "title": "Cosa fare<br><span class=\"m\">da domani.</span>",
+      "items": [
+        "Usa l'IA per <b>capire e scrivere</b>, non come archivio.",
+        "Chiedi: <b>“Indica solo fonti che puoi linkare.”</b>",
+        "Per contratti, salute e soldi, la parola finale è di <b>un esperto</b>."
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {
+          "icon": "+",
+          "text": "Segui @nabooq_"
+        },
+        {
+          "icon": "↓",
+          "text": "Salva il post"
+        },
+        {
+          "icon": "↗",
+          "text": "Mandalo a chi usa ChatGPT per le ricerche"
+        }
+      ]
+    }
+  ],
+  "caption": "ChatGPT può inventarsi le fonti. Nel Regno Unito è successo anche in tribunale.\n\nIl 26 novembre il Bureau of Investigative Journalism ha raccontato come l'intelligenza artificiale sta entrando nelle cause, con sentenze citate che non esistono.\n\n→ oltre 20 casi in cui i giudici hanno attribuito all'IA citazioni inesistenti\n→ nel primo caso, 9 decisioni portate in aula erano state generate con l'IA\n→ le \"allucinazioni\" sembrano vere: per questo servono controlli\n→ nel carosello trovi 4 controlli da fare in 2 minuti\n\nMandalo a chi usa ChatGPT per le ricerche.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#ChatGPT #intelligenzaartificiale #fakenews #IA #studenti"
+}

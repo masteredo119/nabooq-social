@@ -1,0 +1,97 @@
+{
+  "topic": "Studio Anthropic: l'IA riduce le assunzioni, non (ancora) i posti",
+  "format": "carosello",
+  "rubrica": "La notizia IA",
+  "formato": "notizia spiegata",
+  "scheduled": "2026-12-01T12:30:00+01:00",
+  "sources": [
+    "https://www.anthropic.com/research/working-with-ai"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "La notizia IA · Lavoro",
+      "title": "L'IA non licenzia.<br><span class=\"m\">Fa assumere meno.</span>",
+      "sub": "Cosa dice il nuovo studio di Anthropic su 58 aziende."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Cosa è successo",
+      "title": "58 aziende.<br><span class=\"m\">66 interviste.</span>",
+      "body": "Il <b>23 novembre</b> Anthropic, l'azienda di Claude, ha pubblicato lo studio <b>“Working with AI”</b>.<br><br>Ha chiesto ad aziende americane che usano l'IA cosa sta cambiando davvero nel lavoro."
+    },
+    {
+      "type": "stat",
+      "theme": "ice",
+      "kicker": "Il dato che conta",
+      "big": "2 su 3",
+      "caption": "delle aziende intervistate dicono di <b>assumere meno</b> a causa dell'IA.",
+      "note": "Un terzo di questi cali viene dal non sostituire chi se ne va."
+    },
+    {
+      "type": "split",
+      "theme": "dark",
+      "kicker": "E i licenziamenti?",
+      "title": "Pochi. Per ora.",
+      "blocks": [
+        {
+          "label": "Posti eliminati dall'IA",
+          "text": "Solo in <b>2 aziende su 58</b> l'automazione ha cancellato un posto e qualcuno l'ha perso."
+        },
+        {
+          "label": "Chi resta indietro",
+          "text": "<b>5 aziende</b> spingono fuori chi non vuole usare l'IA.",
+          "fill": true
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Il dettaglio che sorprende",
+      "title": "Le startup?<br><span class=\"m\">4 volte più persone.</span>",
+      "body": "Le 6 startup che hanno dato una stima dicono che <b>senza IA</b> servirebbero in media <b>4 volte i dipendenti</b>.<br><br>E 10 aziende stanno <b>assumendo di più</b> grazie all'IA."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "In pratica",
+      "title": "Cosa fare<br><span class=\"m\">da domani.</span>",
+      "items": [
+        "Diventa <b>chi sa usare l'IA</b> nel tuo ruolo.",
+        "Usala dove il lavoro <b>si blocca</b>, non solo per scrivere email.",
+        "Misura il tempo risparmiato e <b>fallo vedere</b>."
+      ]
+    },
+    {
+      "type": "text",
+      "theme": "dark",
+      "kicker": "Da sapere",
+      "title": "Uno studio,<br><span class=\"m\">non una sentenza.</span>",
+      "body": "È una ricerca <b>qualitativa</b>: interviste a clienti di Anthropic, non un campione rappresentativo.<br><br>Racconta una tendenza. I numeri veri arriveranno con studi più ampi."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {
+          "icon": "+",
+          "text": "Segui @nabooq_"
+        },
+        {
+          "icon": "↓",
+          "text": "Salva il post"
+        },
+        {
+          "icon": "↗",
+          "text": "Mandalo a chi sta cercando lavoro"
+        }
+      ]
+    }
+  ],
+  "caption": "L'intelligenza artificiale non sta licenziando. Sta facendo assumere meno.\n\nIl 23 novembre Anthropic, l'azienda di Claude, ha pubblicato lo studio \"Working with AI\": 66 interviste in 58 aziende americane che usano l'IA.\n\n→ 2 aziende su 3 dicono di assumere meno a causa dell'IA\n→ solo in 2 aziende su 58 l'IA ha cancellato un posto di lavoro\n→ 5 aziende spingono fuori chi non vuole usarla, 10 assumono di più\n→ è uno studio qualitativo, non un campione rappresentativo\n\nMandalo a chi sta cercando lavoro: oggi saper usare l'IA conta.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#intelligenzaartificiale #lavoro #Anthropic #carriera #IA"
+}

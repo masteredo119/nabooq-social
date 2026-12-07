@@ -1,0 +1,100 @@
+{
+  "topic": "OpenAI e Anthropic: l'IA ha trovato punti deboli in parte della crittografia di internet. Cosa sappiamo, senza panico",
+  "format": "carosello",
+  "rubrica": "La notizia IA",
+  "formato": "notizia spiegata",
+  "scheduled": "2026-12-08T12:30:00+01:00",
+  "sources": [
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+    "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "La notizia IA",
+      "title": "L'IA ha trovato falle<br><span class=\"m\">nella crittografia.</span>",
+      "sub": "Il lucchetto di internet. Cosa sappiamo davvero, senza panico.",
+      "alt": "Copertina: l'intelligenza artificiale ha trovato falle nella crittografia di internet. Cosa sappiamo davvero, senza panico."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Cosa è successo",
+      "title": "Due aziende.<br><span class=\"m\">La stessa scoperta.</span>",
+      "body": "Testando modelli non ancora pubblici, <b>OpenAI e Anthropic</b> hanno trovato, ognuna per conto suo, <b>punti deboli</b> in parte della crittografia che protegge internet.<br><br>Lo hanno annunciato insieme il <b>5 dicembre</b>.",
+      "alt": "Cosa è successo: OpenAI e Anthropic, testando modelli di IA non ancora pubblici, hanno trovato punti deboli in parte della crittografia di internet. Annuncio congiunto del 5 dicembre 2026."
+    },
+    {
+      "type": "text",
+      "theme": "dark",
+      "kicker": "In parole semplici",
+      "title": "La crittografia è<br><span class=\"m\">il lucchetto di internet.</span>",
+      "body": "Protegge messaggi, pagamenti e siti con la matematica.<br><br>Le falle non sono nuove: secondo le due aziende <b>“sono sempre esistite”</b>. L'IA è riuscita a vederle.",
+      "alt": "In parole semplici: la crittografia è il lucchetto matematico di internet. Le falle esistevano da sempre, l'intelligenza artificiale le ha individuate."
+    },
+    {
+      "type": "split",
+      "theme": "light",
+      "kicker": "Cosa sappiamo",
+      "title": "Il rischio, oggi.",
+      "blocks": [
+        {
+          "label": "Per te",
+          "text": "OpenAI e Anthropic: <b>nessuna minaccia immediata</b> per il pubblico. Governo USA: nessun pericolo “immediato e diffuso”."
+        },
+        {
+          "label": "Cosa resta sicuro",
+          "text": "I nuovi standard <b>post-quantistici</b> del NIST non sono toccati. I metodi non vengono pubblicati, per sicurezza.",
+          "fill": true
+        }
+      ],
+      "alt": "Cosa sappiamo: secondo OpenAI, Anthropic e il governo USA non c'è una minaccia immediata per il pubblico. Gli standard di crittografia post-quantistica del NIST non sono toccati."
+    },
+    {
+      "type": "stat",
+      "theme": "ice",
+      "kicker": "La reazione",
+      "big": "9",
+      "caption": "aziende tech, tra cui <b>Apple, Google, Microsoft e OpenAI</b>, chiedono di passare “il prima possibile” alla crittografia post-quantistica.",
+      "note": "Fonte: dichiarazione congiunta del 2 dicembre 2026, a sostegno delle indicazioni del governo USA.",
+      "alt": "La reazione: 9 aziende tecnologiche, tra cui Apple, Google, Microsoft e OpenAI, chiedono di passare il prima possibile alla crittografia post-quantistica."
+    },
+    {
+      "type": "text",
+      "theme": "dark",
+      "kicker": "Perché conta",
+      "title": "Il conto alla rovescia<br><span class=\"m\">accelera.</span>",
+      "body": "OpenAI e Anthropic anticipano il passaggio dei loro sistemi alla nuova crittografia: da “diversi anni” alla <b>prima metà del 2027</b>.<br><br>Se l'IA trova le falle per prima, <b>chi difende guadagna tempo</b>.",
+      "alt": "Perché conta: OpenAI e Anthropic anticipano alla prima metà del 2027 il passaggio dei loro sistemi alla crittografia post-quantistica."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Da salvare",
+      "title": "Cosa fare<br><span class=\"m\">adesso.</span>",
+      "items": [
+        "<b>Niente panico</b>: oggi non c'è una minaccia immediata per te.",
+        "<b>Aggiorna</b> telefono, computer e browser: le nuove protezioni arrivano così.",
+        "Lavori in azienda? Chiedi all'IT se c'è un <b>piano post-quantistico</b>.",
+        "Diffida di chi scrive <b>“internet è bucato”</b>."
+      ],
+      "alt": "Cosa fare adesso: niente panico, aggiorna telefono, computer e browser, chiedi all'IT della tua azienda un piano post-quantistico, diffida di chi scrive che internet è bucato."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {"icon": "+", "text": "Segui @nabooq_"},
+        {"icon": "↓", "text": "Salva il post"},
+        {"icon": "↗", "text": "Mandalo a chi lavora nell'IT"}
+      ],
+      "alt": "Segui @nabooq_ per l'intelligenza artificiale che conta, ogni settimana. Salva il post e mandalo a chi lavora nell'IT."
+    }
+  ],
+  "caption": "L'intelligenza artificiale ha trovato falle nella crittografia di internet. Ecco cosa sappiamo, senza panico.\n\nIl 5 dicembre OpenAI e Anthropic hanno annunciato che, testando modelli non ancora pubblici, hanno scoperto punti deboli in parte della crittografia che protegge internet.\n\n→ le falle sono nella matematica e, secondo le due aziende, esistevano da sempre\n→ per OpenAI, Anthropic e il governo USA non è una minaccia immediata\n→ i nuovi standard post-quantistici del NIST non sono toccati\n→ 9 aziende tech chiedono di passare alla nuova crittografia il prima possibile\n\nMandalo a chi lavora nell'IT.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#intelligenzaartificiale #cybersecurity #crittografia #OpenAI #Anthropic"
+}

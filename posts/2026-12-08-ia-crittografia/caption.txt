@@ -1,0 +1,14 @@
+L'intelligenza artificiale ha trovato falle nella crittografia di internet. Ecco cosa sappiamo, senza panico.
+
+Il 5 dicembre OpenAI e Anthropic hanno annunciato che, testando modelli non ancora pubblici, hanno scoperto punti deboli in parte della crittografia che protegge internet.
+
+→ le falle sono nella matematica e, secondo le due aziende, esistevano da sempre
+→ per OpenAI, Anthropic e il governo USA non è una minaccia immediata
+→ i nuovi standard post-quantistici del NIST non sono toccati
+→ 9 aziende tech chiedono di passare alla nuova crittografia il prima possibile
+
+Mandalo a chi lavora nell'IT.
+
+Segui @nabooq_ per l'IA che conta, spiegata semplice.
+
+#intelligenzaartificiale #cybersecurity #crittografia #OpenAI #Anthropic

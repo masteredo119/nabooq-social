@@ -11,11 +11,20 @@ Aggiornato dall'agente ogni lunedì. Le indicazioni del titolare hanno la preced
 - 30/11/2026 · Primi dati (3 caroselli, sotto la soglia di 6 post: nessuna regola applicata). Il confronto "Astra o Sol" (sabato) è l'unico con una condivisione: punteggio virale 33,3 contro 0 degli altri due. Ipotesi: i confronti pratici "quale scegliere" danno un motivo per mandarli a qualcuno.
 - 30/11/2026 · Il Reel pubblicato a mano il 23/11 (fuori dal sistema) ha raggiunto 51 persone con 6 condivisioni, contro 9-10 persone per carosello: conferma che i Reel arrivano di più ai non follower.
 
+- 07/12/2026 · Con 6 caroselli misurati, l'unico con condivisioni resta il confronto "Astra o Sol" (punteggio 15,8): diventa il formato modello (regola 1). I post fatti a mano dal titolare arrivano molto più lontano: 3/12 "Il grigio non è una scelta" 257 persone e 9 condivisioni, Reel del 23/11 64 persone e 6 condivisioni, contro 15-37 persone per carosello.
+
 ## Cosa non funziona
 - 30/11/2026 · Copertura molto bassa (9-10 persone per carosello) e zero salvataggi su tutti e tre: il profilo è ancora piccolo e i caroselli non escono dalla cerchia dei follower.
 - 30/11/2026 · CTA "Scrivilo nei commenti": 0 commenti su 3 post. Da questa settimana in caption una sola CTA mirata ("Mandalo a…" o "Salvalo"), come da sezione 5.
 
+- 07/12/2026 · Settimana 1/12-5/12: zero condivisioni, salvataggi e commenti su tutti e tre (punteggio medio 0). La CTA "Mandalo a…" da sola non basta. "5 prompt per chiudere il 2026" ha avuto la copertura più alta (37) ma il tasso di interazione più basso (2,7%): la lista di prompt viene vista ma non coinvolge.
+
+## Decisioni
+- 07/12/2026 · Regola 1: il formato "confronto" (Astra o Sol) si riusa giovedì 10/12. Regola 2: "Da salvare" è ultima per 2 settimane di fila (punteggi a 0, spareggio sul tasso di interazione: 11,1% e 2,7%), quindi passa da "prompt da copiare" a "confronto" (chat o dot). Regola 3: non applicata.
+
 ## Da provare
+- 07/12/2026 · Settimana 8/12-12/12: notizia spiegata "senza panico" (crittografia), confronto "chat o dot" (Da salvare), mito vs realtà con numeri forti (musica IA su Tidal). Slide 2 sempre scritta come secondo gancio.
+- 07/12/2026 · Dalla settimana del 14/12 (4 settimane di dati): Reel breve con le slide animate del carosello migliore, perché i Reel e i post del titolare raggiungono 2-10 volte più persone dei caroselli.
 - 30/11/2026 · Settimana 1/12-5/12: test dei formati "notizia spiegata" (lavoro), "prompt da copiare" e "mito sfatato", con CTA "Mandalo a…" su un destinatario preciso in tutti e tre.
 - Dopo 4 settimane: versione Reel breve (slide animate, senza volti né immagini IA) del carosello migliore della settimana, perché i Reel arrivano di più ai non follower. Da valutare senza cambiare il sistema grafico.
 - Confrontare le CTA "Salvalo" contro "Mandalo a…" sul punteggio virale.

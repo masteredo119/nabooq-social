@@ -1,0 +1,88 @@
+{
+  "topic": "Musica fatta con l'IA: i numeri di Tidal, che dal 9 dicembre rimuove i brani interamente generati. 3 miti smontati",
+  "format": "carosello",
+  "rubrica": "IA nella vita vera",
+  "formato": "mito sfatato",
+  "scheduled": "2026-12-12T12:30:00+01:00",
+  "sources": [
+    "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+    "https://www.engadget.com/2326812/tidal-is-banning-ai-generated-music/"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "IA nella vita vera · Mito",
+      "title": "4 canzoni<br>nuove su 10<br><span class=\"m\">sono fatte dall'IA.</span>",
+      "sub": "Lo dice Tidal, che dal 9 dicembre ha deciso di cancellarle.",
+      "alt": "Copertina: su Tidal 4 canzoni nuove su 10 sono fatte dall'intelligenza artificiale. Dal 9 dicembre la piattaforma le cancella."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Mito 1",
+      "title": "“Le canzoni fatte con l'IA<br><span class=\"m\">sono poche.”</span>",
+      "body": "Falso. Su Tidal, negli ultimi 90 giorni, il <b>43%</b> dei brani distribuiti era generato <b>interamente dall'IA</b>.<br><br>Il 6 novembre si è superato il <b>60%</b>.",
+      "alt": "Mito 1, le canzoni fatte con l'intelligenza artificiale sono poche: falso. Su Tidal il 43% dei brani distribuiti negli ultimi 90 giorni era interamente generato dall'IA."
+    },
+    {
+      "type": "stat",
+      "theme": "ice",
+      "kicker": "Il catalogo",
+      "big": "27 mln",
+      "caption": "brani su Tidal già segnalati come generati dall'IA: il <b>6,3%</b> di tutta la musica disponibile.",
+      "note": "Fonte: Tidal, 25 novembre 2026.",
+      "alt": "Il catalogo: 27 milioni di brani su Tidal sono già segnalati come generati dall'intelligenza artificiale, il 6,3% della musica disponibile."
+    },
+    {
+      "type": "text",
+      "theme": "dark",
+      "kicker": "Mito 2",
+      "title": "“Se ci sono,<br><span class=\"m\">qualcuno le ascolta.”</span>",
+      "body": "Quasi nessuno. Secondo Tidal, il <b>96%</b> di questi brani non ha avuto <b>nemmeno un ascolto</b> negli ultimi tre mesi.<br><br>Tantissimi caricamenti. Zero pubblico.",
+      "alt": "Mito 2, se ci sono qualcuno le ascolta: secondo Tidal il 96% dei brani generati con l'IA non ha avuto nemmeno un ascolto in tre mesi."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Mito 3",
+      "title": "“Tidal vieta l'IA<br><span class=\"m\">nella musica.”</span>",
+      "body": "Non proprio. Dal <b>9 dicembre</b> rifiuta e rimuove solo i brani <b>fatti interamente</b> dall'IA.<br><br>Se l'IA è uno strumento nelle mani dell'artista, il brano <b>resta</b>.",
+      "alt": "Mito 3, Tidal vieta l'IA nella musica: non proprio. Dal 9 dicembre rimuove solo i brani fatti interamente dall'intelligenza artificiale; quelli assistiti dall'IA restano."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kicker": "In pratica",
+      "title": "Cosa cambia<br><span class=\"m\">per te.</span>",
+      "items": [
+        "<b>Se ascolti</b>: su Tidal spariscono i brani fatti solo dall'IA.",
+        "<b>Se fai musica</b>: l'IA come aiuto va bene, il brano tutto IA no.",
+        "<b>Occhio ai falsi</b>: Tidal ha tolto oltre 65.000 brani sospettati di usare il nome di artisti veri."
+      ],
+      "alt": "Cosa cambia: chi ascolta non trova più su Tidal brani fatti solo dall'IA; chi fa musica può usare l'IA come aiuto; Tidal ha tolto oltre 65.000 brani che imitavano artisti veri."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {
+          "icon": "+",
+          "text": "Segui @nabooq_"
+        },
+        {
+          "icon": "↓",
+          "text": "Salva il post"
+        },
+        {
+          "icon": "↗",
+          "text": "Mandalo a chi fa musica"
+        }
+      ],
+      "alt": "Segui @nabooq_ per l'intelligenza artificiale che conta, ogni settimana. Salva il post e mandalo a chi fa musica."
+    }
+  ],
+  "caption": "Su Tidal 4 canzoni nuove su 10 sono fatte interamente dall'intelligenza artificiale.\n\nDal 9 dicembre la piattaforma di musica in streaming rifiuta e rimuove i brani generati solo con l'IA. I numeri che ha pubblicato smontano tre convinzioni diffuse.\n\n→ negli ultimi 90 giorni il 43% dei brani distribuiti era tutto IA\n→ circa 27 milioni di brani nel catalogo sono già segnalati come IA\n→ il 96% di questi non ha avuto nemmeno un ascolto in tre mesi\n→ i brani in cui l'IA è solo un aiuto restano\n\nMandalo a chi fa musica.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#musica #intelligenzaartificiale #IA #Tidal #musicisti"
+}

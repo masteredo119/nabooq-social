@@ -1,0 +1,106 @@
+{
+  "topic": "ChatGPT dots arrivano in Italia: chat o dot, quando usare cosa e come attivarli",
+  "format": "carosello",
+  "rubrica": "Da salvare",
+  "formato": "confronto",
+  "scheduled": "2026-12-10T12:30:00+01:00",
+  "sources": [
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "https://community.openai.com/t/dots-are-going-global-available-in-plus-pro-business-and-enterprise-worldwide/1424021",
+    "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "Da salvare · Confronto",
+      "title": "Il nuovo assistente di ChatGPT<br><span class=\"m\">è arrivato in Italia.</span>",
+      "sub": "Si chiama dot. Ecco quando usarlo al posto della chat.",
+      "alt": "Copertina: il nuovo assistente di ChatGPT, il dot, è arrivato in Italia. Quando usarlo al posto della chat."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Cos'è",
+      "title": "Non risponde e basta.<br><span class=\"m\">Segue le cose per te.</span>",
+      "body": "Un <b>dot</b> è un assistente personale dentro ChatGPT: prende in carico <b>compiti che durano nel tempo</b>, impara le tue preferenze e agisce su app e siti.<br><br>Dal <b>2 dicembre</b> arriva anche in Italia con Plus, Pro e Business.",
+      "alt": "Cos'è un dot di ChatGPT: un assistente personale che segue compiti nel tempo, impara le preferenze e agisce su app e siti. Dal 2 dicembre 2026 in arrivo in Italia con Plus, Pro e Business."
+    },
+    {
+      "type": "split",
+      "theme": "dark",
+      "kicker": "Il confronto",
+      "title": "Chat o dot?",
+      "blocks": [
+        {
+          "label": "Chat · quando le scrivi",
+          "text": "Una domanda, una risposta. Perfetta per <b>testi, idee e riassunti</b>, adesso."
+        },
+        {
+          "label": "Dot · nel tempo",
+          "text": "Un compito che dura: <b>controlla, ti avvisa, prepara</b>. Prima delle azioni importanti ti chiede l'ok.",
+          "fill": true
+        }
+      ],
+      "alt": "Confronto chat o dot: la chat di ChatGPT risponde quando le scrivi; il dot segue un compito nel tempo, controlla, avvisa e chiede l'ok prima delle azioni importanti."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Esempi di OpenAI",
+      "title": "Cosa gli puoi<br><span class=\"m\">affidare.</span>",
+      "items": [
+        "Avvisarti se una <b>bolletta</b> sale e cercare di meglio.",
+        "Chiedere un <b>rimborso</b> se un acquisto cala di prezzo, con il tuo ok.",
+        "Seguire gli <b>annunci di case</b> nel tuo budget.",
+        "Un <b>riepilogo</b> ogni mattina dei giorni feriali."
+      ],
+      "alt": "Cosa affidare a un dot di ChatGPT: controllo delle bollette, richiesta di rimborso se un prezzo cala, annunci di case nel tuo budget, riepilogo ogni mattina."
+    },
+    {
+      "type": "list",
+      "theme": "dark",
+      "kicker": "Come si attiva",
+      "title": "3 passi.",
+      "items": [
+        "Apri ChatGPT <b>dal computer</b>, app o sito: il dot si crea solo lì.",
+        "Segui la configurazione e <b>dagli un nome</b>.",
+        "Affidagli un compito <b>con tutti i dettagli</b>. Poi gli parli anche dal telefono."
+      ],
+      "alt": "Come attivare un dot di ChatGPT in 3 passi: aprire ChatGPT dal computer, seguire la configurazione e dargli un nome, affidargli un compito con tutti i dettagli."
+    },
+    {
+      "type": "text",
+      "theme": "ice",
+      "kicker": "Il controllo resta tuo",
+      "title": "Decidi tu<br><span class=\"m\">cosa fa da solo.</span>",
+      "body": "Le email preparate dal dot <b>aspettano la tua approvazione</b>. Nelle regole puoi chiedergli di domandarti sempre prima di agire, e puoi <b>metterlo in pausa</b>.<br><br>OpenAI avverte: <b>può sbagliare</b>. Controlla.",
+      "alt": "Il controllo resta tuo: le email del dot aspettano l'approvazione, puoi chiedere conferma prima di ogni azione e metterlo in pausa. Il dot può sbagliare."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Da salvare",
+      "title": "Cosa fare<br><span class=\"m\">adesso.</span>",
+      "items": [
+        "Scegli <b>un compito noioso</b> che ripeti ogni settimana.",
+        "Imposta che ti chieda <b>sempre l'ok</b> prima di agire.",
+        "Per la prima settimana, <b>controlla</b> tutto quello che fa."
+      ],
+      "alt": "Cosa fare adesso con i dots di ChatGPT: scegli un compito ripetitivo, imposta la richiesta di conferma, controlla il lavoro la prima settimana."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {"icon": "+", "text": "Segui @nabooq_"},
+        {"icon": "↓", "text": "Salva il post"},
+        {"icon": "↗", "text": "Mandalo a chi usa ChatGPT ogni giorno"}
+      ],
+      "alt": "Segui @nabooq_ per l'intelligenza artificiale che conta, ogni settimana. Salva il post e mandalo a chi usa ChatGPT ogni giorno."
+    }
+  ],
+  "caption": "ChatGPT ha un nuovo assistente personale, il dot. E ora arriva anche in Italia.\n\nDal 2 dicembre OpenAI sta portando i dots in Europa sui piani Plus, Pro e Business. Non rispondono e basta: seguono compiti nel tempo e ti avvisano quando serve.\n\n→ la chat risponde quando le scrivi, il dot segue un compito per giorni\n→ esempi: bollette che salgono, rimborsi se un prezzo cala, annunci di case\n→ si crea dal computer, poi gli parli anche dal telefono\n→ prima delle azioni importanti chiede la tua approvazione\n\nSalvalo per quando lo attivi.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#ChatGPT #OpenAI #intelligenzaartificiale #assistentevirtuale #produttività"
+}

@@ -21,6 +21,7 @@ Aggiornato dall'agente ogni lunedì. Le indicazioni del titolare hanno la preced
 
 ## Decisioni
 - 07/12/2026 · Regola 1: il formato "confronto" (Astra o Sol) si riusa giovedì 10/12. Regola 2: "Da salvare" è ultima per 2 settimane di fila (punteggi a 0, spareggio sul tasso di interazione: 11,1% e 2,7%), quindi passa da "prompt da copiare" a "confronto" (chat o dot). Regola 3: non applicata.
+- 07/12/2026 · I post dell'8, 10 e 12 dicembre sono in Buffer come bozze (con data e ora già impostate): il prompt settimanale chiede bozze fino al 13/12 e la programmazione diretta è stata bloccata dal controllo dei permessi. Da chiarire con il titolare quale regola vale, perché contrasta con l'indicazione del 24/11 "niente bozze".
 
 ## Da provare
 - 07/12/2026 · Settimana 8/12-12/12: notizia spiegata "senza panico" (crittografia), confronto "chat o dot" (Da salvare), mito vs realtà con numeri forti (musica IA su Tidal). Slide 2 sempre scritta come secondo gancio.

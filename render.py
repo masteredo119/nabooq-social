@@ -4,7 +4,7 @@
 Uso:  python3 render.py posts/<cartella>/post.json
 Output: posts/<cartella>/slide-01.png, slide-02.png, ...
 
-Tipi di slide: cover, text, list, split, stat, cta. Temi: dark, light, ice.
+Tipi di slide: cover, text, list, split, stat, myth, versus, prompt, cta. Temi: dark, light, ice.
 Nei testi sono ammessi solo: <b>, <br>, <span class="m">seconda riga attenuata</span>, <span class="hl">accento ghiaccio</span>.
 Requisiti: Python 3 + Playwright (pip install playwright && playwright install chromium).
 """
@@ -51,6 +51,21 @@ def slide_html(s, i, n):
     elif t == "stat":
         inner = (f'{kicker(s)}<div class="big">{s["big"]}</div><div class="cap">{s["caption"]}</div>'
                  + (f'<div class="note muted">{s["note"]}</div>' if s.get("note") else '<div style="margin-bottom:auto"></div>'))
+    elif t == "myth":
+        inner = (f'{kicker(s)}<div class="main">'
+                 f'<div class="tag no">✗ {s.get("false_label","Falso")}</div><div class="claim">{s["claim"]}</div>'
+                 f'<div class="tag yes">✓ {s.get("true_label","Vero")}</div><div class="truth">{s["truth"]}</div></div>')
+    elif t == "versus":
+        a, b = s["cols"]
+        rows = "".join(f'<div class="row"><div class="crit">{r["label"]}</div>'
+                       f'<div class="c">{r["a"]}</div><div class="c win">{r["b"]}</div></div>' for r in s["rows"])
+        inner = (f'{kicker(s)}<h2>{s["title"]}</h2><div class="table">'
+                 f'<div class="row head"><div class="crit"></div><div class="c">{a}</div><div class="c win">{b}</div></div>'
+                 f'{rows}</div>')
+    elif t == "prompt":
+        inner = (f'{kicker(s)}<h2>{s["title"]}</h2><div class="term"><div class="bar"><span>{s.get("label","Prompt · copia e incolla")}</span>'
+                 f'<span class="dots">● ● ●</span></div><div class="code"><span class="caret">›</span>{s["prompt"]}</div></div>'
+                 + (f'<div class="use muted">{s["use"]}</div>' if s.get("use") else ""))
     elif t == "cta":
         acts = "".join(f'<div class="act"><span>{a["icon"]}</span>{a["text"]}</div>' for a in s.get("actions", []))
         inner = f'{kicker(s)}<div class="main"><h2>{s["title"]}</h2><div class="actions">{acts}</div></div>'

@@ -23,26 +23,41 @@
       "theme": "light",
       "kicker": "Cos'è",
       "title": "Non risponde e basta.<br><span class=\"m\">Segue le cose per te.</span>",
-      "body": "Un <b>dot</b> è un assistente personale dentro ChatGPT: prende in carico <b>compiti che durano nel tempo</b>, impara le tue preferenze e agisce su app e siti.<br><br>Dal <b>2 dicembre</b> arriva anche in Italia con Plus, Pro e Business.",
+      "body": "Un <b>dot</b> è un assistente personale dentro ChatGPT: prende in carico <b>compiti che durano nel tempo</b> e agisce su app e siti.<br><br>Dal <b>2 dicembre</b> arriva anche in Italia con Plus, Pro e Business.",
       "alt": "Cos'è un dot di ChatGPT: un assistente personale che segue compiti nel tempo, impara le preferenze e agisce su app e siti. Dal 2 dicembre 2026 in arrivo in Italia con Plus, Pro e Business."
     },
     {
-      "type": "split",
+      "type": "versus",
       "theme": "dark",
       "kicker": "Il confronto",
       "title": "Chat o dot?",
-      "blocks": [
+      "cols": [
+        "Chat",
+        "Dot"
+      ],
+      "rows": [
         {
-          "label": "Chat · quando le scrivi",
-          "text": "Una domanda, una risposta. Perfetta per <b>testi, idee e riassunti</b>, adesso."
+          "label": "Quando",
+          "a": "Quando le scrivi",
+          "b": "Anche quando <b>non ci sei</b>"
         },
         {
-          "label": "Dot · nel tempo",
-          "text": "Un compito che dura: <b>controlla, ti avvisa, prepara</b>. Prima delle azioni importanti ti chiede l'ok.",
-          "fill": true
+          "label": "Cosa fa",
+          "a": "Testi, idee, riassunti",
+          "b": "Controlla, avvisa, prepara"
+        },
+        {
+          "label": "Durata",
+          "a": "Una risposta",
+          "b": "Un compito di <b>giorni</b>"
+        },
+        {
+          "label": "Azioni",
+          "a": "Nessuna",
+          "b": "Ti chiede <b>l'ok</b> prima"
         }
       ],
-      "alt": "Confronto chat o dot: la chat di ChatGPT risponde quando le scrivi; il dot segue un compito nel tempo, controlla, avvisa e chiede l'ok prima delle azioni importanti."
+      "alt": "Confronto chat o dot. La chat risponde quando le scrivi, per testi, idee e riassunti. Il dot lavora anche quando non ci sei: controlla, avvisa e prepara, segue un compito per giorni e chiede l'ok prima delle azioni importanti."
     },
     {
       "type": "list",
@@ -70,12 +85,14 @@
       "alt": "Come attivare un dot di ChatGPT in 3 passi: aprire ChatGPT dal computer, seguire la configurazione e dargli un nome, affidargli un compito con tutti i dettagli."
     },
     {
-      "type": "text",
-      "theme": "ice",
-      "kicker": "Il controllo resta tuo",
-      "title": "Decidi tu<br><span class=\"m\">cosa fa da solo.</span>",
-      "body": "Le email preparate dal dot <b>aspettano la tua approvazione</b>. Nelle regole puoi chiedergli di domandarti sempre prima di agire, e puoi <b>metterlo in pausa</b>.<br><br>OpenAI avverte: <b>può sbagliare</b>. Controlla.",
-      "alt": "Il controllo resta tuo: le email del dot aspettano l'approvazione, puoi chiedere conferma prima di ogni azione e metterlo in pausa. Il dot può sbagliare."
+      "type": "prompt",
+      "theme": "light",
+      "kicker": "Il primo compito",
+      "title": "Copialo e<br><span class=\"m\">daglielo oggi.</span>",
+      "label": "Prompt · copia e incolla",
+      "prompt": "Ogni mattina dei giorni feriali controlla il mio <b>calendario</b> e i <b>messaggi recenti</b>. Dimmi cosa è cambiato e quali decisioni aspettano me. Prima di agire, <b>chiedimi sempre l'ok</b>.",
+      "use": "Puoi metterlo in pausa quando vuoi. E può <b>sbagliare</b>: controlla.",
+      "alt": "Prompt da copiare per il dot: ogni mattina dei giorni feriali controlla il mio calendario e i messaggi recenti, dimmi cosa è cambiato e quali decisioni aspettano me, prima di agire chiedimi sempre l'ok. Il dot si può mettere in pausa e può sbagliare."
     },
     {
       "type": "list",
@@ -95,9 +112,18 @@
       "kicker": "nabooq · Digital & AI services",
       "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
       "actions": [
-        {"icon": "+", "text": "Segui @nabooq_"},
-        {"icon": "↓", "text": "Salva il post"},
-        {"icon": "↗", "text": "Mandalo a chi usa ChatGPT ogni giorno"}
+        {
+          "icon": "+",
+          "text": "Segui @nabooq_"
+        },
+        {
+          "icon": "↓",
+          "text": "Salva il post"
+        },
+        {
+          "icon": "↗",
+          "text": "Mandalo a chi usa ChatGPT ogni giorno"
+        }
       ],
       "alt": "Segui @nabooq_ per l'intelligenza artificiale che conta, ogni settimana. Salva il post e mandalo a chi usa ChatGPT ogni giorno."
     }

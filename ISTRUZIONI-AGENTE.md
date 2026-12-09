@@ -56,6 +56,10 @@ Il sistema è ricavato da nabooq.com.
   - ghiaccio `#C8EFFF`: accento, al massimo una slide intera o poche parole.
 - **Font:** Space Grotesk per i titoli (regular, grandi, seconda riga in grigio), Inter per il testo, IBM Plex Mono per le etichette. In assenza dei font si usano i sostituti nel CSS.
 - **Struttura tipo:** `cover` (dark) → `text`/`list`/`split` → `stat` (ice, se c'è un numero forte) → `list` "Cosa fare adesso" → `cta` (dark).
+- **Slide di rubrica (dal 09/12/2026, scelta del titolare per variare il format):** ogni carosello usa almeno una di queste, con gli stessi colori e font:
+  - `myth` · mito vs realtà: `claim` (la convinzione sbagliata, barrata) e `truth` (la realtà con il dato). Ideale per "IA nella vita vera".
+  - `versus` · confronto a tabella: `cols` (due nomi, il secondo evidenziato) e `rows` (`label`, `a`, `b`), da 3 a 5 righe brevi. Ideale per confronti e "Da salvare".
+  - `prompt` · box da copiare in stile terminale: `title`, `prompt` (testo da copiare), `label` e `use` facoltativi. Ideale per "Da salvare".
 - **CTA finale (sempre):**
   - titolo tipo "L'IA che conta. / Ogni settimana."
   - azioni: "Segui @nabooq_", "Salva il post", "Mandalo a chi deve vederlo"
@@ -80,8 +84,8 @@ Il sistema è ricavato da nabooq.com.
 
 ## 6. Infrastruttura
 
-- **Repository GitHub pubblico `nabooq-social`.** Contiene il kit (questo file, `render.py`, `templates/`, `brand/`), i post (`posts/AAAA-MM-GG-tema/`: `post.json`, PNG, `caption.txt`), il registro `log.csv` e gli apprendimenti `learnings.md`.
-- **URL delle immagini:** `https://raw.githubusercontent.com/<proprietario>/nabooq-social/main/posts/<cartella>/slide-NN.png`. Prima di creare il post su Buffer, verifica che i file siano stati inviati (`git push` riuscito).
+- **Repository GitHub privato `nabooq-social`** (privato dal 09/12/2026, su richiesta del titolare). Contiene il kit (questo file, `render.py`, `templates/`, `brand/`), i post (`posts/AAAA-MM-GG-tema/`: `post.json`, PNG, `caption.txt`), il registro `log.csv` e gli apprendimenti `learnings.md`.
+- **Immagini su Buffer:** la repository è privata, quindi i link raw di GitHub non funzionano più. Carica ogni slide con `upload_asset` passando `file` (nome e dimensione esatta in byte), poi invia il file con `curl --fail-with-body -X PUT --data-binary "@posts/<cartella>/slide-NN.png" "<upload.url>"` e usa l'`id` restituito negli `assets` del post. Prima fai commit e push del post su GitHub, come archivio.
 - **Buffer:** organizzazione "My organization", canale Instagram `nabooq_` (business), fuso Europe/Rome. Si usa `create_post` con:
   - `channelId` da `list_channels`, mai inventato;
   - `schedulingType: automatic`;

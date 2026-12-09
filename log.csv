@@ -4,7 +4,7 @@ data,rubrica,tema,cartella,buffer_id,stato
 2026-11-28,IA nella vita vera,GPT-6.2 Astra o Sol: quale usare,posts/2026-11-28-astra-vs-sol,6b044bf69f81e6b0249f13ef,programmato
 2026-12-01,La notizia IA,Studio Anthropic: l'IA fa assumere meno (notizia spiegata),posts/2026-12-01-ia-assunzioni,6b0d87b46611c43af808d952,programmato
 2026-12-03,Da salvare,5 prompt per chiudere il 2026 (prompt da copiare),posts/2026-12-03-prompt-fine-anno,6b0d87ce7ab83fa568206ab5,programmato
-2026-12-05,IA nella vita vera,L'IA inventa le fonti: casi nei tribunali UK + 4 controlli (mito sfatato),posts/2026-12-05-ia-fonti-inventate,6b0d87cef36df5fff1d501ee,programmato
-2026-12-08,La notizia IA,OpenAI e Anthropic: l'IA trova falle nella crittografia · senza panico (notizia spiegata),posts/2026-12-08-ia-crittografia,6b16692b66486dea50b531d9,bozza
-2026-12-10,Da salvare,ChatGPT dots in Italia: chat o dot (confronto),posts/2026-12-10-chatgpt-dots,6b16694266486dea50b53f0f,bozza
-2026-12-12,IA nella vita vera,Musica IA su Tidal: 43% dei nuovi brani e rimozione dal 9/12 (mito sfatato),posts/2026-12-12-tidal-musica-ia,6b16694366486dea50b53f2f,bozza
+2026-12-05,IA nella vita vera,L'IA inventa le fonti: casi nei tribunali UK + 4 controlli (mito sfatato · slide myth),posts/2026-12-05-ia-fonti-inventate,6b0d87cef36df5fff1d501ee,programmato
+2026-12-08,La notizia IA,OpenAI e Anthropic: l'IA trova falle nella crittografia · senza panico (notizia spiegata),posts/2026-12-08-ia-crittografia,6b16692b66486dea50b531d9,saltato (bozza non pubblicata · ok del titolare)
+2026-12-10,Da salvare,ChatGPT dots in Italia: chat o dot (confronto · slide versus + prompt),posts/2026-12-10-chatgpt-dots,6b16694266486dea50b53f0f
+2026-12-12,IA nella vita vera,Musica IA su Tidal: 43% dei nuovi brani e rimozione dal 9/12 (mito sfatato · slide myth),posts/2026-12-12-tidal-musica-ia,6b16694366486dea50b53f2f

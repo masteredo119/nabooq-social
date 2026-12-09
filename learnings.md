@@ -7,7 +7,7 @@ Aggiornato dall'agente ogni lunedì. Le indicazioni del titolare hanno la preced
 - Gestione completamente autonoma (24/11/2026): il titolare non interviene sul profilo. Niente bozze: ogni post si programma direttamente su Buffer, anche prima del 14/12/2026. Il titolare riceve solo i riepiloghi.
 - 09/12/2026: confermata la programmazione diretta su Buffer, niente bozze. Il post di martedì 08/12 (crittografia) è saltato perché rimasto bozza: va bene così, non si recupera.
 - 09/12/2026: variare il format. Scelte le nuove slide di rubrica `myth`, `versus` e `prompt` (stessi colori e font), da usare in ogni carosello.
-- 09/12/2026: repository GitHub privata. Le slide si caricano direttamente su Buffer.
+- 09/12/2026: il titolare vuole la repository GitHub privata. Si fa appena il connettore Buffer è ricollegato con il permesso di caricare immagini; poi le slide si caricano direttamente su Buffer.
 - Monitorare la crescita del profilo in growth.csv e usarla per coordinare le pubblicazioni secondo ISTRUZIONI-AGENTE.md, sezione 9 (24/11/2026).
 
 ## Cosa funziona

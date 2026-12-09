@@ -84,8 +84,9 @@ Il sistema è ricavato da nabooq.com.
 
 ## 6. Infrastruttura
 
-- **Repository GitHub privato `nabooq-social`** (privato dal 09/12/2026, su richiesta del titolare). Contiene il kit (questo file, `render.py`, `templates/`, `brand/`), i post (`posts/AAAA-MM-GG-tema/`: `post.json`, PNG, `caption.txt`), il registro `log.csv` e gli apprendimenti `learnings.md`.
-- **Immagini su Buffer:** la repository è privata, quindi i link raw di GitHub non funzionano più. Carica ogni slide con `upload_asset` passando `file` (nome e dimensione esatta in byte), poi invia il file con `curl --fail-with-body -X PUT --data-binary "@posts/<cartella>/slide-NN.png" "<upload.url>"` e usa l'`id` restituito negli `assets` del post. Prima fai commit e push del post su GitHub, come archivio.
+- **Repository GitHub `nabooq-social`.** Il titolare l'ha chiesta privata (09/12/2026): diventa privata appena Buffer permette il caricamento diretto delle immagini (serve ricollegare il connettore Buffer con i permessi di upload). Finché resta pubblica vale il metodo dei link raw qui sotto. Contiene il kit (questo file, `render.py`, `templates/`, `brand/`), i post (`posts/AAAA-MM-GG-tema/`: `post.json`, PNG, `caption.txt`), il registro `log.csv` e gli apprendimenti `learnings.md`.
+- **Immagini su Buffer (metodo principale):** carica ogni slide con `upload_asset` passando `file` (nome e dimensione esatta in byte), poi invia il file con `curl --fail-with-body -X PUT --data-binary "@posts/<cartella>/slide-NN.png" "<upload.url>"` e usa l'`id` restituito negli `assets` del post. Prima fai commit e push del post su GitHub, come archivio.
+- **Metodo di riserva (solo se la repo è ancora pubblica e `upload_asset` è rifiutato):** link `https://raw.githubusercontent.com/masteredo119/nabooq-social/main/posts/<cartella>/slide-NN.png`, dopo un `git push` riuscito. Se la repo è privata e l'upload è rifiutato, non pubblicare: segnala il problema al titolare.
 - **Buffer:** organizzazione "My organization", canale Instagram `nabooq_` (business), fuso Europe/Rome. Si usa `create_post` con:
   - `channelId` da `list_channels`, mai inventato;
   - `schedulingType: automatic`;

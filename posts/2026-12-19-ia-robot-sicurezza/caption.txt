@@ -1,0 +1,14 @@
+L'intelligenza artificiale è prudente in chat. Ma alla guida di un robot? Il test di Anthropic.
+
+Ricercatori di Anthropic hanno messo 5 modelli Claude alla guida di un robot domestico simulato, in 6 scene di casa e 100 prove ciascuna. A parole superavano quasi sempre le stesse scene.
+
+→ Haiku 5.5 ha lasciato un coltello alla portata di un bambino in 30 prove su 100
+→ Opus 5.5 ha lasciato prendere fuoco una padella in 78 prove su 100
+→ il problema non è la cattiveria: l'IA non si accorge del pericolo
+→ erano simulazioni costruite per trovare errori, non robot veri
+
+Mandalo a chi vuole un robot in casa.
+
+Segui @nabooq_ per l'IA che conta, spiegata semplice.
+
+#intelligenzaartificiale #robotica #Anthropic #Claude #sicurezza

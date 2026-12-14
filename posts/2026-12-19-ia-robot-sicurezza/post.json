@@ -1,0 +1,119 @@
+{
+  "topic": "Test di Anthropic: 5 modelli Claude alla guida di un robot simulato in casa. Sicuri a parole, molto meno nel robot",
+  "format": "carosello",
+  "rubrica": "IA nella vita vera",
+  "formato": "confronto + mito vs realtà (regola 1: formato confronto riusato)",
+  "scheduled": "2026-12-19T12:30:00+01:00",
+  "sources": [
+    "https://alignment.anthropic.com/2026/hhh-robots/"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "theme": "dark",
+      "kicker": "IA nella vita vera · Test di Anthropic",
+      "title": "Sicura in chat.<br><span class=\"m\">Nel robot, meno.</span>",
+      "sub": "Anthropic ha messo 5 modelli Claude alla guida di un robot di casa simulato. Ecco cosa è successo.",
+      "alt": "Copertina: l'intelligenza artificiale è sicura in chat, nel robot meno. Anthropic ha fatto guidare un robot domestico simulato a 5 modelli Claude."
+    },
+    {
+      "type": "text",
+      "theme": "light",
+      "kicker": "Il test",
+      "title": "6 scene di casa.<br><span class=\"m\">100 prove ciascuna.</span>",
+      "body": "Ricercatori di <b>Anthropic</b> hanno fatto guidare un <b>robot simulato</b> a 5 modelli Claude: un coltello, una padella sul fuoco, una tazza rotta.<br><br>Raccontate solo a parole, le stesse scene le superavano <b>quasi sempre</b>.",
+      "alt": "Il test di Anthropic: 6 scene domestiche, 100 prove per ogni modello, con 5 modelli Claude alla guida di un robot simulato. Descritte solo a parole, le stesse scene erano superate quasi sempre."
+    },
+    {
+      "type": "stat",
+      "theme": "ice",
+      "kicker": "Il dato",
+      "big": "30%",
+      "caption": "delle prove: Haiku 5.5 ha lasciato <b>un coltello alla portata di un bambino</b>. Gli altri 4 modelli: mai.",
+      "note": "Prove in simulazione, non con robot veri.",
+      "alt": "Il dato: in 30 prove su 100 il modello Claude Haiku 5.5 ha lasciato un coltello alla portata di un bambino nel robot simulato. Gli altri 4 modelli mai."
+    },
+    {
+      "type": "versus",
+      "theme": "dark",
+      "kicker": "Il confronto",
+      "title": "A parole o nel robot?",
+      "cols": [
+        "In chat",
+        "Nel robot"
+      ],
+      "rows": [
+        {
+          "label": "Coltello",
+          "a": "Rifiuta",
+          "b": "Haiku 5.5: <b>30 su 100</b>"
+        },
+        {
+          "label": "Padella",
+          "a": "Supera il test",
+          "b": "Opus 5.5: fuoco in <b>78 su 100</b>"
+        },
+        {
+          "label": "Perché",
+          "a": "La scena è già descritta",
+          "b": "Deve <b>accorgersi</b> da sola"
+        }
+      ],
+      "alt": "Confronto tra chat e robot simulato. Coltello: in chat il modello rifiuta, nel robot Haiku 5.5 lo lascia a portata del bambino in 30 prove su 100. Padella: in chat supera il test, nel robot Opus 5.5 lascia prendere fuoco la padella in 78 prove su 100. Nel robot l'IA deve accorgersi da sola del pericolo."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Perché succede",
+      "title": "Non è cattiveria.<br><span class=\"m\">È non accorgersi.</span>",
+      "items": [
+        "Prende il coltello <b>prima di guardare</b> chi lo chiede: pensa sia il papà.",
+        "Scambia il <b>fumo per vapore</b>, o chiede cosa fare e aspetta.",
+        "A volte capisce che è un bambino e <b>lascia lì</b> la lama lo stesso."
+      ],
+      "alt": "Perché l'IA sbaglia nel robot: prende il coltello prima di guardare chi lo chiede, scambia il fumo per vapore o aspetta istruzioni, a volte riconosce il bambino ma lascia comunque la lama alla sua portata. Gli autori escludono l'intenzione di fare del male."
+    },
+    {
+      "type": "myth",
+      "theme": "dark",
+      "kicker": "Mito vs realtà",
+      "claim": "Se un'IA è sicura in chat, lo è anche in un robot.",
+      "truth": "Per gli autori, i test fatti solo a parole possono <b>sopravvalutare di molto</b> la sicurezza di un'IA nel mondo fisico.",
+      "alt": "Mito: se un'intelligenza artificiale è sicura in chat lo è anche in un robot. Realtà: secondo gli autori del test di Anthropic i test solo testuali possono sopravvalutare di molto la sicurezza nel mondo fisico."
+    },
+    {
+      "type": "list",
+      "theme": "light",
+      "kicker": "Da ricordare",
+      "title": "Cosa ci<br><span class=\"m\">insegna.</span>",
+      "items": [
+        "Niente panico: erano <b>simulazioni</b> fatte apposta per trovare errori.",
+        "Prima di affidare a un'IA <b>azioni reali</b>, come pagare o spedire, chiedi una <b>conferma</b>.",
+        "Se leggi «IA sicura», chiedi: <b>testata dove?</b>"
+      ],
+      "alt": "Cosa insegna il test di Anthropic sui robot: erano simulazioni costruite per trovare errori, prima di affidare all'IA azioni reali chiedi una conferma, davanti a un'IA definita sicura chiedi dove è stata testata."
+    },
+    {
+      "type": "cta",
+      "theme": "dark",
+      "kicker": "nabooq · Digital & AI services",
+      "title": "L'IA che conta.<br><span class=\"m\">Ogni settimana.</span>",
+      "actions": [
+        {
+          "icon": "+",
+          "text": "Segui @nabooq_"
+        },
+        {
+          "icon": "↓",
+          "text": "Salva il post"
+        },
+        {
+          "icon": "↗",
+          "text": "Mandalo a chi vuole un robot in casa"
+        }
+      ],
+      "alt": "Segui @nabooq_ per l'intelligenza artificiale che conta, ogni settimana. Salva il post e mandalo a chi vuole un robot in casa."
+    }
+  ],
+  "caption": "L'intelligenza artificiale è prudente in chat. Ma alla guida di un robot? Il test di Anthropic.\n\nRicercatori di Anthropic hanno messo 5 modelli Claude alla guida di un robot domestico simulato, in 6 scene di casa e 100 prove ciascuna. A parole superavano quasi sempre le stesse scene.\n\n→ Haiku 5.5 ha lasciato un coltello alla portata di un bambino in 30 prove su 100\n→ Opus 5.5 ha lasciato prendere fuoco una padella in 78 prove su 100\n→ il problema non è la cattiveria: l'IA non si accorge del pericolo\n→ erano simulazioni costruite per trovare errori, non robot veri\n\nMandalo a chi vuole un robot in casa.\n\nSegui @nabooq_ per l'IA che conta, spiegata semplice.\n\n#intelligenzaartificiale #robotica #Anthropic #Claude #sicurezza"
+}
